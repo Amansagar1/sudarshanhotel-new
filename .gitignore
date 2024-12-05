@@ -6,7 +6,6 @@
 # /build/
 
 /# IDE/editor-specific files
-.vscode/
 .idea/
 
 # Logs
@@ -17,4 +16,4 @@
 Thumbs.db  # Windows
 
 # Environment files
-.env
+config.bat
